@@ -1,0 +1,61 @@
+MAIORIS INTELLIGENCE STUDIO
+Creative Audit : Studio et questionnaire client
+
+
+CE QUE CONTIENT LE DOSSIER
+
+site/                   Le projet prêt à l'emploi
+  studio/               L'outil de MAIORIS : projets, analyse, rapports PDF et Word
+  questionnaire/        La page que le client remplit sur son téléphone
+sources/                Le code du Studio, pour un développeur
+
+
+L'ESSAYER SUR VOTRE ORDINATEUR
+
+1. Décompressez le zip.
+2. Double-cliquez sur site/index.html. Le Studio s'ouvre.
+Tout marche ainsi, sauf l'envoi du questionnaire au client.
+
+
+LE METTRE EN LIGNE
+
+1. Mettez en ligne le contenu du dossier « site » chez votre hébergeur
+   (Cloudflare Pages, par exemple), si possible sur un sous-domaine
+   comme audit.maioris.net. L'adresse doit commencer par https.
+   Ne mettez pas le dossier « sources » en ligne.
+2. Protégez l'adresse /studio/ par un accès réservé (Cloudflare Access
+   ou un mot de passe chez votre hébergeur). Laissez /questionnaire/
+   accessible à tous.
+3. Ouvrez le Studio à cette adresse. Les liens pour le client
+   pointent alors tout seuls vers votre questionnaire.
+
+
+VOS DONNÉES
+
+Les projets sont enregistrés dans le navigateur où vous travaillez.
+Ils ne passent pas d'un ordinateur à l'autre, ni d'une adresse à
+l'autre, et disparaissent si vous effacez les données du navigateur.
+Après chaque séance : menu du projet, « Télécharger une sauvegarde ».
+Le fichier contient aussi les pièces jointes. Pour reprendre ailleurs :
+« Restaurer une sauvegarde ».
+
+Les réponses du client reviennent par WhatsApp. Copiez le message,
+puis collez-le dans l'étape Questionnaires.
+
+
+CE QUI MARCHE SEULEMENT DANS LA VERSION CLAUDE.AI
+
+Rédaction, traduction et relecture par Claude, lecture des PDF scannés
+et des photos, dictée, synchronisation entre appareils, réception
+automatique par Netlify.
+
+
+POUR UN DÉVELOPPEUR
+
+Dans sources/ : npm install, puis npm run build.
+Le résultat est écrit dans site/studio/js/app.bundle.js.
+Les 40 affirmations existent dans le Studio et dans le questionnaire.
+Pour les modifier, utilisez « Méthode » dans le Studio : le lien les
+transmet au questionnaire. Ne les changez pas dans un seul des deux.
+
+Icônes Phosphor (licence MIT). Bibliothèques : jsPDF, docx (MIT).

@@ -1,0 +1,12 @@
+{
+ "name": "maioris-intelligence-studio",
+ "version": "1.8.2",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "build": "esbuild studio/js/app.js --bundle --format=iife --charset=utf8 --outfile=../site/studio/js/app.bundle.js"
+ },
+ "devDependencies": {
+  "esbuild": "0.28.2"
+ }
+}
